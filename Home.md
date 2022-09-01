@@ -1,0 +1,1 @@
+I learned about more game design ideas, about the needed resources, and I enjoyed my first day in the class.
