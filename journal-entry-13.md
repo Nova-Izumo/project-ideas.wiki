@@ -1,0 +1,1 @@
+I learned and realized it is too late for me, I'm doomed in this class I don't know how to do anything. I cant make anything related to unity, my game will never be finished, and I can't do anything but admit that I failed.
