@@ -1,0 +1,1 @@
+I started to learn more about what was necessary for my game.
